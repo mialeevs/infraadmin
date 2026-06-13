@@ -1,0 +1,22 @@
+# Vagrant Configuration - Customize your VM here
+# This file allows you to override defaults without editing the Vagrantfile
+
+# VM Identification
+hostname: infraadmin
+box: manrala/ubuntu-26.04
+box_version: '1.0.0'
+
+# Hardware Resources (adjust based on your Mac's resources)
+memory: 4096           # RAM in MB
+cpus: 2                # Number of CPU cores
+disk_size: '30GB'      # Disk size
+
+# Provider Configuration
+provider: parallels
+
+# Network Configuration
+use_dhcp: false        # Set to true for DHCP, false for static IP
+# ip: 192.168.56.10    # Static IP (uncomment to customize)
+
+# Synced Folders
+# Host project folder is shared to /vagrant inside the VM via Parallels shared folders
